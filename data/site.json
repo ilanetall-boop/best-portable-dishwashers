@@ -1019,6 +1019,16 @@
       "minutes": 13,
       "date": "2026-11-28",
       "featured": true
+    },
+    {
+      "slug": "ventilation-and-air-circulation-claims-explained",
+      "title": "72 Hours or 73? What 'Ventilation' Claims on a Portable Dishwasher Actually Promise",
+      "description": "AIRMSEN prints 72 hours, EUHOMY prints 73. Neither number is independently measured. What the claim is describing, and whether the extra hour means anything.",
+      "category": "Guide",
+      "hero": "hero-ventilation-and-air-circulation-claims-explained",
+      "minutes": 15,
+      "date": "2026-11-29",
+      "featured": true
     }
   ]
 }
