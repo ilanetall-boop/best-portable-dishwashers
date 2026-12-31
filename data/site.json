@@ -1323,6 +1323,16 @@
       "minutes": 15,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "summit-appliance-18-inch-vs-24-inch-ada-dishwashers-compared",
+      "title": "Summit Appliance's ADA-Compliant Dishwashers: 18-Inch vs 24-Inch",
+      "description": "Summit builds both widths to the same ADA standard. What changes between the two besides the extra place settings the wider model holds.",
+      "category": "Comparison",
+      "hero": "hero-summit-appliance-18-inch-vs-24-inch-ada-dishwashers-compared",
+      "minutes": 15,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
