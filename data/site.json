@@ -1333,6 +1333,16 @@
       "minutes": 15,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "cheap-vs-premium-portable-dishwashers-what-changes",
+      "title": "Cheap vs. Premium Portable Dishwashers: What Actually Changes",
+      "description": "More money buys quieter motors, more wash programs, and real heated drying, not just a different color. Here's where the gap is real and where it isn't.",
+      "category": "Buying advice",
+      "hero": "hero-cheap-vs-premium-portable-dishwashers-what-changes",
+      "minutes": 13,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
